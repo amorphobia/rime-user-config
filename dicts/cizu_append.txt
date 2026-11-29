@@ -10011,6 +10011,7 @@
 空驶	kyek	oa	950
 恐是	kyek	vo	950
 开源社区	kyeq	va	950
+控分	kyfn	iu	1050
 空放	kyfp	oo	950
 恐防	kyfp	va	950
 空防	kyfp	oa	850
