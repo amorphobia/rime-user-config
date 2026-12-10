@@ -20703,6 +20703,7 @@
 要吃	yzwk	vo	1050
 妖王	yzwp	av	950
 要写	yzxd	vo	950
+要由	yzyd	vi	950
 妖言	yzyf	ao	850
 要坐	yzzl	vi	950
 最东	zbdy	ov	950
