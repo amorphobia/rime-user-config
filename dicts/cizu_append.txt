@@ -2284,6 +2284,7 @@
 呆蛙	dhws	oi	950
 代位	dhww	ii	950
 歹心	dhxb	vo	850
+大会员	dhy	vio	950
 带音	dhyb	vo	950
 代议	dhyk	io	950
 代以	dhyk	ia	850
