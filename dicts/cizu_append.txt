@@ -17401,6 +17401,7 @@
 冲坡	wypl	ov	950
 重跑	wypz	uo	950
 王耀庆	wyq	vio	950
+重入	wyrj	uu	950
 王以太	wyt	vav	950
 冲田	wytm	oi	850
 宠她	wyts	oa	950
