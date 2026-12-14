@@ -19540,6 +19540,7 @@
 印刷机	yej	uav	750
 一时间	yej	voo	750
 一神教	yej	vou	750
+页角	yejc	vu	850
 夜惊	yejg	oo	850
 邺城	yejr	iv	950
 叶城	yejr	ov	950
