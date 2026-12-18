@@ -17839,6 +17839,7 @@
 区星	xdxg	vo	850
 邪行	xdxg	vu	850
 区姓	xdxg	va	750
+邪修	xdxq	vi	950
 斜下	xdxs	iv	950
 协音	xdyb	uo	950
 叶音	xdyb	oo	850
