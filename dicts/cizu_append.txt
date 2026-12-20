@@ -5331,6 +5331,7 @@
 法考	fskz	au	1050
 发绿	fsll	aa	850
 渣浪	fslp	aa	950
+发量	fslx	ao	850
 炸麦	fsmh	ov	950
 发齉	fsnp	au	1050
 发囊	fsnp	av	950
