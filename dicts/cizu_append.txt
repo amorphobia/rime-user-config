@@ -19501,6 +19501,7 @@
 右旗	ydqk	vo	850
 有其	ydqk	vv	750
 右七	ydqk	vv	650
+有张	ydqp	va	850
 有券	ydqt	vo	850
 有墙	ydqx	vv	950
 油枪	ydqx	av	850
