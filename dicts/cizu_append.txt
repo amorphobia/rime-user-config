@@ -7177,6 +7177,7 @@
 黄熟	hmej	vo	850
 黄鼠	hmej	vu	850
 好麻烦	hmf	aoo	950
+红磨坊	hmf	aov	850
 黄风	hmfr	vu	950
 黄祸	hmhl	vo	950
 黄骅	hmhq	va	850
